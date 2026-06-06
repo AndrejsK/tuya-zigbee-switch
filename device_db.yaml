@@ -4919,6 +4919,33 @@ SWITCH_LERLINK_TS0011:
   info: Needs ID and pinout confirmation
   threads: https://github.com/romasku/tuya-zigbee-switch/issues/333
   store: https://www.aliexpress.com/item/1005004761142268.html
+SWITCH_LERLINK_TS0001:
+  human_name: LerLink 1-gang switch
+  category: switch
+  power: mains
+  neutral: optional
+  output: null
+  device_type: end_device
+  stock_model_name: TS0001
+  stock_manufacturer_name: _TZ3000_ehgouyvu
+  stock_converter_manufacturer: Tuya
+  stock_converter_model: TS0001
+  override_z2m_device: null
+  tuya_module: ZT3L
+  mcu_family: Telink
+  mcu: TLSR8258
+  config_str: null____;LerLink-1-gang;SC2u;RC3;IB1;M;
+  alt_config_str: null
+  old_manufacturer_names: null
+  old_zb_models: null
+  stock_manufacturer_id: 4417
+  stock_image_type: 54179
+  firmware_image_type: 43624
+  build: yes
+  status: in_progress
+  info: Needs ID and pinout confirmation
+  threads: https://github.com/romasku/tuya-zigbee-switch/issues/333
+  store: https://www.aliexpress.com/item/1005004761142268.html
 SWITCH_LERLINK_TS0012:
   human_name: LerLink 2-gang switch
   category: switch
