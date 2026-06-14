@@ -1,12 +1,12 @@
 [
   {
-    "fileName": "tlc_switch-1.1.2-7a08dd30-forced.zigbee",
+    "fileName": "tlc_switch-1.1.3-4009c771-forced.zigbee",
     "fileVersion": 4294967295,
     "fileSize": 150402,
-    "url": "https://github.com/AndrejsK/tuya-zigbee-switch/raw/c0901d2d4d0cc533218534fcb3537c26cbc2e5a4/bin/end_device/SWITCH_LERLINK_TS0001_END_DEVICE/tlc_switch-1.1.2-7a08dd30-forced.zigbee",
+    "url": "https://github.com/AndrejsK/tuya-zigbee-switch/raw/refs/heads/tuya-1gang-build/bin/end_device/SWITCH_LERLINK_TS0001_END_DEVICE/tlc_switch-1.1.3-4009c771-forced.zigbee",
     "imageType": 43624,
     "manufacturerCode": 4417,
-    "sha512": "c3458f52c90aa0414869eea132875b457a796d18c429073fdba3104b9981cd81ef2635a8957c63f4c5838d420c4d62313c9ad91a7a75cca50a1814e284c71a1d",
+    "sha512": "c60ae0c6eee5b14790a5ab6ad3eb4e6270de2564d848f39a905aec74acf3e1c2bd14f267429f81b89cbbb574954e30d714097d006181a18aeb022a2337cc2ebf",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_ehgouyvu",
